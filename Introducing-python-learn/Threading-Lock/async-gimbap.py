@@ -3,7 +3,7 @@ import time
 
 async def make_gimbap(order_num):
     print(f'김밥 만드는 중 - 주문번호 : #{order_num}...')
-    await asyncio.sleep(5)
+    await asyncio.sleep(5) # 김밥 만드는 시간
     print(f'김밥 완성 - 주문번호 : #{order_num}!')
 
 async def main():
