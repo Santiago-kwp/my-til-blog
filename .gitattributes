@@ -1,0 +1,4 @@
+*.html linguist-vendored
+*.css linguist-vendored
+*.ipynb linguist-vendored
+외부라이브러리폴더/* linguist-vendored
